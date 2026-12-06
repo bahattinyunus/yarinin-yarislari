@@ -178,3 +178,7 @@ python 06_digital_twin/app.py
 **Organizasyon:** Çetin 
 
 > *"Gelecek onu bekleyenlerin değil, satır satır kodlayanların olacaktır."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
